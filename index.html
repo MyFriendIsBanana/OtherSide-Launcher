@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Потойбіччя</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0c10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>ПОТОЙБІЧЧЯ</h1>
+    <p class="en">THE OTHER SIDE</p>
+  </header>
+  <section id="middle">
+    <div id="news" hidden></div>
+    <form id="ask" hidden>
+      <h2>Тільки для своїх</h2>
+      <p>Введи пароль, який дав Тошик.</p>
+      <input id="user" type="text" autocomplete="username" value="otherside" hidden><input id="word" type="password" autocomplete="current-password" aria-label="Пароль">
+      <label><input id="keep" type="checkbox"> Запам'ятати на цьому комп'ютері</label>
+      <button type="submit" hidden></button>
+    </form>
+    <div id="card" hidden></div>
+  </section>
+  <footer>
+    <div class="info">
+      <div class="line"><span id="status" role="status">Шукаю зв'язок…</span><span id="pct"></span></div>
+      <div class="track"><div id="bar"></div></div>
+      <div id="small"></div>
+      <nav>
+        <button type="button" id="check" hidden>Перевірити файли</button>
+        <button type="button" id="folder" hidden>Інша папка</button>
+        <button type="button" id="app" hidden>Встановити як програму</button>
+        <button type="button" id="forget" hidden>Забути пароль</button>
+        <span id="ver"></span>
+      </nav>
+    </div>
+    <button type="button" id="go" disabled>…</button>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
